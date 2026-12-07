@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yummee – your kitchen, sorted</title>
+<meta name="description" content="Yummee keeps track of your cupboard, builds your shopping list, plans meals from your recipes and logs what you eat. Free for iPhone.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --accent:#B85300; --ink:#1d1d1f; --muted:#5f6368; --line:#ececf0; --bg:#fffdf8; --card:#ffffff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --accent:#FFA53D; --ink:#f2f2f7; --muted:#a1a1a6; --line:#2c2c2e; --bg:#121110; --card:#1c1b19; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color:var(--accent); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; padding-top:18px; padding-bottom:18px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:var(--ink); text-decoration:none; }
+  .brand .logo { width:32px; height:32px; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:15px; }
+  .hero { text-align:center; padding:56px 0 40px; }
+  .hero .logo { width:148px; height:148px; filter:drop-shadow(0 12px 24px rgba(255,122,26,.28)); }
+  h1 { font-size:clamp(36px, 6vw, 56px); line-height:1.08; margin:24px 0 12px; letter-spacing:-0.02em; }
+  .lead { font-size:20px; color:var(--muted); max-width:560px; margin:0 auto 28px; }
+  .store { display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--bg);
+           border-radius:14px; padding:14px 24px; font-weight:600; text-decoration:none; font-size:17px; }
+  .store small { display:block; font-weight:400; font-size:12px; opacity:.8; text-align:left; }
+  .note { color:var(--muted); font-size:14px; margin-top:12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:16px; padding:24px 0 8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; }
+  .card h2 { font-size:19px; margin:10px 0 6px; }
+  .card p { margin:0; color:var(--muted); font-size:16px; }
+  .icon { width:40px; height:40px; border-radius:12px; display:grid; place-items:center;
+          background:linear-gradient(135deg,#FFC233,#FF7A1A); color:#fff; font-size:20px; }
+  .privacy { text-align:center; padding:40px 0 8px; }
+  .privacy h2 { font-size:26px; margin:0 0 8px; }
+  .privacy p { color:var(--muted); max-width:560px; margin:0 auto; }
+  .placeholder { background:#fff3cd; color:#5c4400; padding:0 4px; border-radius:4px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding:22px 0 40px; color:var(--muted); font-size:14px; }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC233"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#lg)"/><circle cx="512" cy="512" r="322" fill="#fff"/><circle cx="512" cy="512" r="262" fill="none" stroke="#FFE7C2" stroke-width="12"/><g fill="none" stroke="#3B2618" stroke-width="30" stroke-linecap="round"><path d="M386 470 Q426 418 466 470"/><path d="M558 470 Q598 418 638 470"/></g><ellipse cx="612" cy="628" rx="44" ry="34" transform="rotate(-28 612 628)" fill="#FF5C7A"/><path d="M378 572 Q512 690 646 572" fill="none" stroke="#3B2618" stroke-width="32" stroke-linecap="round"/></svg>Yummee</a>
+  <nav><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC233"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#lg2)"/><circle cx="512" cy="512" r="322" fill="#fff"/><circle cx="512" cy="512" r="262" fill="none" stroke="#FFE7C2" stroke-width="12"/><g fill="none" stroke="#3B2618" stroke-width="30" stroke-linecap="round"><path d="M386 470 Q426 418 466 470"/><path d="M558 470 Q598 418 638 470"/></g><ellipse cx="612" cy="628" rx="44" ry="34" transform="rotate(-28 612 628)" fill="#FF5C7A"/><path d="M378 572 Q512 690 646 572" fill="none" stroke="#3B2618" stroke-width="32" stroke-linecap="round"/></svg>
+    <h1>Your kitchen, sorted.</h1>
+    <p class="lead">Yummee keeps track of what's in your cupboard, writes your shopping list, plans meals from your own recipes and shows the calories you have left today.</p>
+    <!-- When the app is live: replace this link with Apple's official "Download on the App Store" badge
+         (from Apple's marketing resources) and the app's App Store address. -->
+    <a class="store" href="#" aria-disabled="true">
+      <span><small>Coming soon to the</small>App Store</span>
+    </a>
+    <p class="note">Free for iPhone · UK</p>
+  </section>
+
+  <section class="grid" aria-label="Features">
+    <div class="card"><div class="icon">&#9638;</div><h2>Scan and stock up</h2><p>Scan barcodes to add food, with product details, Nutri-Score and allergens. Get a reminder before anything goes past its use-by date.</p></div>
+    <div class="card"><div class="icon">&#10003;</div><h2>A list that writes itself</h2><p>Set how many of each staple you like to keep, and Yummee adds it to your list when you run low. Sorted by aisle, with receipt scanning to track spending.</p></div>
+    <div class="card"><div class="icon">&#9733;</div><h2>Cook what you have</h2><p>Add recipes from PDFs, cookbook pages, photos or websites. See what you can make now, plan the week and follow step-by-step cook mode.</p></div>
+    <div class="card"><div class="icon">&#9829;</div><h2>Eat and move</h2><p>Log meals and workouts to see the calories you have left today, track your weight, and connect Apple Health if you like.</p></div>
+  </section>
+
+  <section class="privacy">
+    <h2>Private by design</h2>
+    <p>Everything you add stays on your iPhone. No account, no ads, no tracking. <a href="privacy-policy.html">Read the privacy policy</a>.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 <span class="placeholder">Nick Shorey</span>. Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a>.</span>
+  <span><a href="support.html">Support</a> · <a href="privacy-policy.html">Privacy policy</a> · <span class="placeholder">hello@yummee.app</span></span>
+</div></footer>
+</body>
+</html>

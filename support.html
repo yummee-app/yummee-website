@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yummee help and support</title>
+<style>
+  :root { --green:#B85300; --ink:#1d1d1f; --muted:#5f6368; --line:#e5e5ea; --bg:#ffffff; --soft:#f5f7f4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#f2f2f7; --muted:#a1a1a6; --line:#38383a; --bg:#111211; --soft:#1c1f1c; --green:#FFA53D; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  header { border-bottom:1px solid var(--line); }
+  .wrap { max-width:720px; margin:0 auto; padding:0 20px; }
+  .brand { display:flex; align-items:center; gap:10px; padding:18px 0; font-weight:700; font-size:20px; }
+  .brand { color:var(--ink); text-decoration:none; } .brand .logo { width:32px; height:32px; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:18px; font-size:15px; }
+  .top { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; }
+  h1 { font-size:34px; line-height:1.2; margin:36px 0 6px; }
+  h2 { font-size:22px; margin:36px 0 8px; }
+  h3 { font-size:18px; margin:24px 0 4px; }
+  p, li { color:var(--ink); }
+  .meta { color:var(--muted); font-size:15px; margin:0 0 24px; }
+  .summary { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:16px 20px; margin:20px 0; }
+  .summary ul { margin:8px 0 0; padding-left:20px; }
+  a { color:var(--green); }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:15px; }
+  th, td { text-align:left; border-bottom:1px solid var(--line); padding:10px 8px; vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  details { border:1px solid var(--line); border-radius:12px; padding:12px 16px; margin:10px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  .placeholder { background:#fff3cd; color:#5c4400; padding:0 4px; border-radius:4px; }
+  footer { border-top:1px solid var(--line); margin-top:48px; padding:20px 0 40px; color:var(--muted); font-size:14px; }
+</style>
+
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC233"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient></defs><rect width="1024" height="1024" rx="230" fill="url(#lg)"/><circle cx="512" cy="512" r="322" fill="#fff"/><circle cx="512" cy="512" r="262" fill="none" stroke="#FFE7C2" stroke-width="12"/><g fill="none" stroke="#3B2618" stroke-width="30" stroke-linecap="round"><path d="M386 470 Q426 418 466 470"/><path d="M558 470 Q598 418 638 470"/></g><ellipse cx="612" cy="628" rx="44" ry="34" transform="rotate(-28 612 628)" fill="#FF5C7A"/><path d="M378 572 Q512 690 646 572" fill="none" stroke="#3B2618" stroke-width="32" stroke-linecap="round"/></svg>Yummee</a>
+  <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy-policy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>Help and support</h1>
+<p class="meta">Questions, problems or ideas: email <span class="placeholder">hello@yummee.app</span>. Please include your iPhone model and iOS version.</p>
+
+<h2>Getting started</h2>
+<details><summary>How do I add food to my cupboard?</summary>
+<p>On the Cupboard tab, tap the barcode button and point the camera at a barcode. Yummee looks the product up and asks whether to add it, and how many you have. You can also tap + to add something by hand, with your own photo.</p></details>
+<details><summary>Why can't Yummee find a product?</summary>
+<p>Product details come from Open Food Facts, a free database built by volunteers. Most popular UK products are there, including many Waitrose and M&amp;S own-label items, but not all. You can still add the item by name. To add a product for everyone, use the Open Food Facts app.</p></details>
+<details><summary>How does the shopping list fill itself?</summary>
+<p>Open an item and set "Keep at least". When stock drops below that number, the item appears on the Shopping tab. You can also add anything by hand. In the shop, tick items or scan them, then tap Check out to add them to your cupboard and record what you paid.</p></details>
+<details><summary>Can Yummee read my receipt?</summary>
+<p>Yes. At Check out, tap Scan receipt. Yummee reads the lines and prices and matches them to your basket; check the result before saving. It remembers your corrections, so shortened receipt names match automatically next time. Flat receipts in good light work best.</p></details>
+
+<h2>Recipes and meals</h2>
+<details><summary>What recipes can I import?</summary>
+<p>PDFs, scanned cookbook pages, photos, links to recipe websites, or recipes you type. Yummee finds the ingredients and method and links ingredients to your cupboard. Check each new recipe once, as layouts vary.</p></details>
+<details><summary>How are recipe calories worked out?</summary>
+<p>From the nutrition data of the cupboard items each ingredient is linked to, and the amounts in the recipe. Ingredients without a link or a weight are listed so you can fix them. The figures are estimates.</p></details>
+
+<h2>Diary, exercise and Apple Health</h2>
+<details><summary>What does "calories available" mean?</summary>
+<p>Your daily target minus what you've eaten, plus what you've burned through exercise. Set your target in Settings.</p></details>
+<details><summary>How do I connect Apple Health?</summary>
+<p>In Settings, switch on the Apple Health options you want and allow access when iOS asks. To change access later, open the Health app, tap your profile picture, then Apps (under Privacy), then Yummee.</p></details>
+
+<h2>Your data</h2>
+<details><summary>Where is my data stored?</summary>
+<p>Only on your iPhone. There's no account. The only thing ever sent to the developer is a product you choose to share with the Yummee database. See the <a href="privacy-policy.html">privacy policy</a>.</p></details>
+<details><summary>How do I share a product with the Yummee database?</summary>
+<p>Open the item in your cupboard and tap Share to Yummee database. Copy the details from the pack in your hand; a photo of the nutrition table fills in the numbers for you to check. Shared products are reviewed before anyone else sees them, and you can follow yours in Settings, under Your contributions.</p></details>
+<details><summary>How do I move to a new iPhone or keep a backup?</summary>
+<p>In Settings, tap Export a backup and save the file to Files or iCloud Drive. On the new iPhone, install Yummee, then use Restore from a backup. Restoring replaces everything in the app with the backup.</p></details>
+
+<h2>Important</h2>
+<p>Nutrition, calorie, allergen, Nutri-Score and exercise figures in Yummee are estimates from product databases and published averages. They may be incomplete or wrong. Always check product labels, and don't rely on Yummee for allergies or medical decisions.</p>
+</main>
+<footer><div class="wrap">Yummee is made by <span class="placeholder">Nick Shorey</span>. Contact: <span class="placeholder">hello@yummee.app</span>. Product data from <a href="https://world.openfoodfacts.org">Open Food Facts</a>, available under the Open Database Licence.</div></footer>
+</body>
+</html>
